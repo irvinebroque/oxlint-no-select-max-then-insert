@@ -1,0 +1,44 @@
+{
+  "name": "oxlint-no-select-max-then-insert",
+  "version": "0.1.0",
+  "description": "Oxlint plugin that flags reading SELECT MAX(col) + 1 in one SQL query and binding it into a separate INSERT on the same table and column.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brendan Irvine-Broque",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/irvinebroque/oxlint-no-select-max-then-insert.git"
+  },
+  "homepage": "https://github.com/irvinebroque/oxlint-no-select-max-then-insert#readme",
+  "bugs": {
+    "url": "https://github.com/irvinebroque/oxlint-no-select-max-then-insert/issues"
+  },
+  "exports": "./src/index.mjs",
+  "main": "./src/index.mjs",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "oxlint",
+    "oxlint-plugin",
+    "oxc",
+    "linter",
+    "sql",
+    "sqlite",
+    "d1",
+    "race-condition",
+    "concurrency",
+    "toctou"
+  ],
+  "peerDependencies": {
+    "oxlint": ">=1.0.0"
+  },
+  "devDependencies": {
+    "oxlint": "^1.97.0"
+  }
+}
